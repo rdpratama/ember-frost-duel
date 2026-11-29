@@ -1,0 +1,39 @@
+/* Ember & Frost — Duel of the Last Lantern: page chrome around the canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #12081c;
+  color: #f5e9d0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 18px;
+}
+
+canvas {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border: 3px solid #8a6a2f;
+  border-radius: 8px;
+  box-shadow: 0 0 42px rgba(255, 150, 60, 0.22), 0 12px 40px rgba(0, 0, 0, 0.55);
+  background: #1b1035;
+}
+
+.hint {
+  margin: 0;
+  max-width: 1280px;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #c9b8a0;
+}
